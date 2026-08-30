@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dembra Dental Clinic | Dental Care In Pakistan</title>
+<meta name="description" content="Visit Dembra Dental Clinic for professional dental care, cosmetic dentistry, teeth whitening, implants, orthodontics, preventive care, and more." />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Dembra Dental Clinic | Dental Care In Pakistan" />
+<meta property="og:description" content="Modern dental care for healthier, happier smiles. Book your appointment with Dembra Dental Clinic today." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="images/hero.webp" />
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%231769E0' d='M12 3c-2.1 0-3 1-4.3 1-1.6 0-3.2-1-4.2 0-1.2 1.2-1 3.4-.6 5.4.5 2.6 1.4 4.7 2.2 7 .4 1.1.8 2.4 2 2.4 1.3 0 1.4-1.7 1.7-3 .2-1 .5-2 1.2-2s1 1 1.2 2c.3 1.3.4 3 1.7 3 1.2 0 1.6-1.3 2-2.4.8-2.3 1.7-4.4 2.2-7 .4-2 .6-4.2-.6-5.4-1-1-2.6 0-4.2 0-1.3 0-2.2-1-4.3-1Z'/%3E%3C/svg%3E" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+
+<!-- Tailwind (utility classes) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/3.4.1/tailwind.min.js"></script>
+<script>
+  // Fallback loader: some networks block the cdnjs Tailwind build, so we
+  // retry from the official play-CDN if the utility runtime failed to attach.
+  if (typeof tailwind === 'undefined') {
+    document.write('<script src="https://cdn.tailwindcss.com"><\/script>');
+  }
+</script>
+<script>
+  window.tailwind = window.tailwind || {};
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          brand: {
+            primary: '#1769E0',
+            deep: '#0B3B82',
+            bright: '#3D8BFF',
+            soft: '#EAF4FF',
+            xlight: '#F5FAFF',
+            ink: '#102A43',
+          },
+        },
+        fontFamily: {
+          sans: ['Inter', 'sans-serif'],
+          display: ['Manrope', 'Inter', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+
+<!-- Custom design system -->
+<link rel="stylesheet" href="styles.css" />
+
+<!-- React + Babel standalone (in-browser JSX/TypeScript, no build step) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.23.5/babel.min.js"></script>
+
+<!-- Local business structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "name": "Dembra Dental Clinic",
+  "image": "images/hero.webp",
+  "telephone": "+923332410839",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "Pakistan"
+  },
+  "hasMap": "https://maps.app.goo.gl/DPoB44kedDevt9BG8?g_st=ac"
+}
+</script>
+</head>
+<body class="bg-white text-[var(--ink)]">
+<div id="root"></div>
+
+<!-- App source: config first (data/types), then components + render -->
+<script type="text/babel" data-presets="typescript" src="src/config.tsx"></script>
+<script type="text/babel" data-presets="react" src="src/app.tsx"></script>
+</body>
+</html>
